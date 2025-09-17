@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11012.119 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroUtils.TupleExtensions", "MicroUtils.TupleExtensions.csproj", "{0CC30A7D-65E2-4F1D-ABD4-430F21520572}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CC30A7D-65E2-4F1D-ABD4-430F21520572}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CC30A7D-65E2-4F1D-ABD4-430F21520572}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CC30A7D-65E2-4F1D-ABD4-430F21520572}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CC30A7D-65E2-4F1D-ABD4-430F21520572}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {654250C1-9DA1-4E29-96BD-C6C632EE8A97}
+	EndGlobalSection
+EndGlobal
