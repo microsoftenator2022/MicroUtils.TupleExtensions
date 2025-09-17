@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<VersionPrefix>0.1.0</VersionPrefix>
+		<VersionPrefix>1.0.0-rc</VersionPrefix>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<Authors>https://github.com/microsoftenator2022</Authors>
 		<PackageProjectUrl>https://github.com/microsoftenator2022/MicroUtils.TupleExtensions</PackageProjectUrl>
